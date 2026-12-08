@@ -59,6 +59,18 @@ Run notebook cells in order. Inspect image samples, class distributions and tens
 - Follow the instructor's private submission channel and naming instructions. Do not upload completed submissions or attendance records to this public repository.
 - Download and verify your files before stopping the GPU instance. Follow the instructor's instructions about storage and compute charges.
 
+## End-of-course evaluation (Deep Learning for Image Analysis)
+
+**For enrolled NTPU students only — complete once after the final class.**
+
+[Open the anonymous course evaluation](https://docs.google.com/forms/d/e/1FAIpQLSdxzutiKvLfJCf0EKWU96tgP4esKoIZDQst6G-s6PKjpkMCQQ/viewform)
+
+Reflect on the entire Fall 2026 course, including lectures, assignments, hands-on image analysis and the NVIDIA DLI workshop. The survey contains 16 rating statements and two optional reflections, and takes approximately 3–4 minutes.
+
+- Share honest, constructive feedback about teaching, TA support, EMI, workload, practical learning, technical skills and course recommendations.
+- Participation is voluntary and does not affect grades or attendance. No name, student ID or email is collected; do not include identifying details in comments.
+- Individual responses remain private. Only aggregated ratings and de-identified summaries may be used for course improvement, prospective student guidance and teaching portfolios.
+
 ## Additional learning and support
 
 - [NVIDIA DLI open-source Fundamentals of Deep Learning](https://github.com/NVDLI/fundamentals-of-deep-learning)
