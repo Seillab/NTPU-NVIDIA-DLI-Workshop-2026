@@ -16,6 +16,8 @@ Live, in-person workshop · 51 students
 | Detailed student training manual | [Word document](materials/NTPU_NVIDIA_DLI_Student_Training_Manual.docx) |
 | Complete practical training notebook | [View notebook](notebooks/NTPU_NVIDIA_DLI_Complete_Workshop.ipynb) · [Download raw notebook](https://raw.githubusercontent.com/Seillab/NTPU-NVIDIA-DLI-Workshop-2026/main/notebooks/NTPU_NVIDIA_DLI_Complete_Workshop.ipynb) |
 | YOLO26 object detection interactive lab | [View notebook](notebooks/NTPU_YOLO26_Object_Detection_Interactive_Lab.ipynb) · [Download raw notebook](https://raw.githubusercontent.com/Seillab/NTPU-NVIDIA-DLI-Workshop-2026/main/notebooks/NTPU_YOLO26_Object_Detection_Interactive_Lab.ipynb) |
+| YOLO26 instance segmentation interactive lab | [View notebook](notebooks/NTPU_YOLO26_Instance_Segmentation_Interactive_Lab.ipynb) · [Download raw notebook](https://raw.githubusercontent.com/Seillab/NTPU-NVIDIA-DLI-Workshop-2026/main/notebooks/NTPU_YOLO26_Instance_Segmentation_Interactive_Lab.ipynb) |
+| YOLO26 pose estimation interactive lab | [View notebook](notebooks/NTPU_YOLO26_Pose_Estimation_Interactive_Lab.ipynb) · [Download raw notebook](https://raw.githubusercontent.com/Seillab/NTPU-NVIDIA-DLI-Workshop-2026/main/notebooks/NTPU_YOLO26_Pose_Estimation_Interactive_Lab.ipynb) |
 | Blank attendance register (both sessions) | [Printable PDF](attendance/NTPU_NVIDIA_DLI_Student_Attendance_Register.pdf) · [Editable Word](attendance/NTPU_NVIDIA_DLI_Student_Attendance_Register.docx) |
 
 > **Required:** Use your official NTPU student email address and correct student ID. Provide identifying details only to the instructor through the designated attendance process; do not post them on GitHub. Bring your laptop and charger. Each student receives one private, single-use Brev coupon in class on December 9. The coupons expire March 31, 2027. Do not share your coupon, passwords or verification codes.
@@ -74,6 +76,18 @@ This independent NTPU laboratory extends Deep Learning for Image Analysis. Open 
 8. Package selected evidence and submit privately. No real GPU run results are supplied; run the lab and record your actual findings.
 
 **Note:** COCO8 is a smoke-test dataset, not a meaningful evaluation benchmark. Use an authorized independent test split and validate on the intended edge device. The notebook's Python cells were syntax-checked and synthetic annotation integrity tests passed; live GPU training and deployment must be verified on Brev/target hardware.
+
+## Extension labs — YOLO26 segmentation and pose estimation
+
+These independent notebooks share the detection lab's GUI-based workflow while using task-specific annotations, training models, metrics and deployment outputs.
+
+| Laboratory | Model | Demonstration dataset | Key results |
+|---|---|---|---|
+| [Object detection](notebooks/NTPU_YOLO26_Object_Detection_Interactive_Lab.ipynb) | YOLO26n / s / m / l / x | COCO8 | Bounding boxes, box AP, precision and recall |
+| [Instance segmentation](notebooks/NTPU_YOLO26_Instance_Segmentation_Interactive_Lab.ipynb) | YOLO26n-seg / s-seg / m-seg / l-seg / x-seg | COCO8-seg | Polygon mask overlays, mask coverage heatmap, box and mask AP |
+| [Pose estimation](notebooks/NTPU_YOLO26_Pose_Estimation_Interactive_Lab.ipynb) | YOLO26n-pose / s-pose / m-pose / l-pose / x-pose | COCO8-pose | Keypoint skeleton/visibility heatmaps, box and OKS-based pose AP |
+
+Both additional notebooks include URL / Drive / directory data loading, task-specific annotation audits, interactive hyperparameters, early stopping, best/last weights, learning curves, per-class metrics, box confusion matrices, image/video/local webcam inference, ONNX/OpenVINO/TensorRT/TorchScript export and parity checks. COCO8 variants are smoke-test data, not meaningful research benchmarks. Students must run the notebooks on Brev or their own compatible environment and measure actual results. Synthetic annotation, geometry, preprocessing and leakage checks passed; GPU training and edge runtime testing remain to be performed.
 
 ## End-of-course evaluation (Deep Learning for Image Analysis)
 
