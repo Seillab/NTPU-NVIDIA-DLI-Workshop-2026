@@ -15,7 +15,7 @@ Live, in-person workshop · 51 students
 |---|---|
 | Detailed student training manual | [Word document](materials/NTPU_NVIDIA_DLI_Student_Training_Manual.docx) |
 | Complete practical training notebook | [View notebook](notebooks/NTPU_NVIDIA_DLI_Complete_Workshop.ipynb) · [Download raw notebook](https://raw.githubusercontent.com/Seillab/NTPU-NVIDIA-DLI-Workshop-2026/main/notebooks/NTPU_NVIDIA_DLI_Complete_Workshop.ipynb) |
-| Blank attendance register (both sessions) | [Printable PDF](attendance/NTPU_NVIDIA_DLI_Student_Attendance_Register.pdf) |
+| Blank attendance register (both sessions) | [Printable PDF](attendance/NTPU_NVIDIA_DLI_Student_Attendance_Register.pdf) · [Editable Word](attendance/NTPU_NVIDIA_DLI_Student_Attendance_Register.docx) |
 
 > **Required:** Use your official NTPU student email address and correct student ID. Provide identifying details only to the instructor through the designated attendance process; do not post them on GitHub. Bring your laptop and charger. Each student receives one private, single-use Brev coupon in class on December 9. The coupons expire March 31, 2027. Do not share your coupon, passwords or verification codes.
 
@@ -29,7 +29,7 @@ Live, in-person workshop · 51 students
 
 ## Step 2 — Launch the approved GPU environment
 
-1. Open the [official NVIDIA DLI course repository](https://github.com/NVDLI/fundamentals-of-deep-learning) and follow its Brev launch link.
+1. Open the [official NVIDIA DLI course repository](https://github.com/NVDLI/fundamentals-of-deep-learning) and follow its Brev launch link, or use the [approved course launchable](https://brev.nvidia.com/launchable/deploy?launchableID=env-3HUPbrETfS4CL0KfnkvdQh5VU9y&nvid=nv-bnr-294524).
 2. Select the recommended T4 or L4 GPU and check the estimated hourly cost. If compute is unavailable, use **Change** and select another T4/L4 provider.
 3. Deploy, wait for the environment to become available, and open its Jupyter notebook.
 4. Download the workshop notebook above and upload it into the DLI tutorials folder so the official ASL dataset helper is available.
