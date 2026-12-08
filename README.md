@@ -40,7 +40,7 @@ Live, in-person workshop · 51 students
 
 | Resource | Download |
 |---|---|
-| Detailed 48-slide student workshop presentation (Dec 9 and 16) | [PowerPoint (.pptx)](materials/NTPU_NVIDIA_DLI_2026_Student_Workshop.pptx) · [Download](https://github.com/Seillab/NTPU-NVIDIA-DLI-Workshop-2026/raw/refs/heads/main/materials/NTPU_NVIDIA_DLI_2026_Student_Workshop.pptx) |
+| Detailed 50-slide student workshop presentation (Dec 9 and 16) | [PowerPoint (.pptx)](materials/NTPU_NVIDIA_DLI_2026_Student_Workshop.pptx) · [Download](https://github.com/Seillab/NTPU-NVIDIA-DLI-Workshop-2026/raw/refs/heads/main/materials/NTPU_NVIDIA_DLI_2026_Student_Workshop.pptx) |
 | Detailed student training manual | [Word document](materials/NTPU_NVIDIA_DLI_Student_Training_Manual.docx) |
 | Complete practical training notebook | [View notebook](notebooks/NTPU_NVIDIA_DLI_Complete_Workshop.ipynb) · [Download raw notebook](https://raw.githubusercontent.com/Seillab/NTPU-NVIDIA-DLI-Workshop-2026/main/notebooks/NTPU_NVIDIA_DLI_Complete_Workshop.ipynb) |
 | YOLO26 object detection interactive lab | [View notebook](notebooks/NTPU_YOLO26_Object_Detection_Interactive_Lab.ipynb) · [Download raw notebook](https://raw.githubusercontent.com/Seillab/NTPU-NVIDIA-DLI-Workshop-2026/main/notebooks/NTPU_YOLO26_Object_Detection_Interactive_Lab.ipynb) |
