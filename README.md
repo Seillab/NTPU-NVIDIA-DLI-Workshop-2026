@@ -15,6 +15,7 @@ Live, in-person workshop · 51 students
 |---|---|
 | Detailed student training manual | [Word document](materials/NTPU_NVIDIA_DLI_Student_Training_Manual.docx) |
 | Complete practical training notebook | [View notebook](notebooks/NTPU_NVIDIA_DLI_Complete_Workshop.ipynb) · [Download raw notebook](https://raw.githubusercontent.com/Seillab/NTPU-NVIDIA-DLI-Workshop-2026/main/notebooks/NTPU_NVIDIA_DLI_Complete_Workshop.ipynb) |
+| YOLO26 object detection interactive lab | [View notebook](notebooks/NTPU_YOLO26_Object_Detection_Interactive_Lab.ipynb) · [Download raw notebook](https://raw.githubusercontent.com/Seillab/NTPU-NVIDIA-DLI-Workshop-2026/main/notebooks/NTPU_YOLO26_Object_Detection_Interactive_Lab.ipynb) |
 | Blank attendance register (both sessions) | [Printable PDF](attendance/NTPU_NVIDIA_DLI_Student_Attendance_Register.pdf) · [Editable Word](attendance/NTPU_NVIDIA_DLI_Student_Attendance_Register.docx) |
 
 > **Required:** Use your official NTPU student email address and correct student ID. Provide identifying details only to the instructor through the designated attendance process; do not post them on GitHub. Bring your laptop and charger. Each student receives one private, single-use Brev coupon in class on December 9. The coupons expire March 31, 2027. Do not share your coupon, passwords or verification codes.
@@ -58,6 +59,21 @@ Run notebook cells in order. Inspect image samples, class distributions and tens
 - Save the completed notebook with executed outputs, exported results ZIP, model comparison table, training and validation curves, confusion matrices, prediction examples, and written findings.
 - Follow the instructor's private submission channel and naming instructions. Do not upload completed submissions or attendance records to this public repository.
 - Download and verify your files before stopping the GPU instance. Follow the instructor's instructions about storage and compute charges.
+
+## Extension lab — YOLO26 object detection and edge deployment
+
+This independent NTPU laboratory extends Deep Learning for Image Analysis. Open the [interactive YOLO26 notebook](notebooks/NTPU_YOLO26_Object_Detection_Interactive_Lab.ipynb) in Brev JupyterLab or a compatible local GPU environment.
+
+1. Verify the GPU/CUDA and use the GUI to select COCO8 (smoke test), a trusted ZIP URL, a local directory/mounted Drive, or a public Google Drive ZIP.
+2. Audit split integrity, annotations, class IDs, normalized bounding boxes, and exact cross-split duplicate images.
+3. Explore labeled data, class imbalance, object geometry, spatial heatmaps, and letterbox/flip preprocessing.
+4. Select model size and hyperparameters with widgets, train and monitor early stopping, and save best/last checkpoints.
+5. Compare training runs, validation and independent test metrics (if available), per-class heatmaps, PR/F1 curves, confusion matrices, and error examples.
+6. Predict with images, directories, video, and a kernel-accessible local/USB webcam or authorized RTSP stream. Cloud Brev kernels cannot ordinarily access a laptop camera directly.
+7. Export ONNX/OpenVINO/TorchScript or target-specific TensorRT, and benchmark latency, FPS and validation parity. Build TensorRT on the intended NVIDIA edge GPU.
+8. Package selected evidence and submit privately. No real GPU run results are supplied; run the lab and record your actual findings.
+
+**Note:** COCO8 is a smoke-test dataset, not a meaningful evaluation benchmark. Use an authorized independent test split and validate on the intended edge device. The notebook's Python cells were syntax-checked and synthetic annotation integrity tests passed; live GPU training and deployment must be verified on Brev/target hardware.
 
 ## End-of-course evaluation (Deep Learning for Image Analysis)
 
