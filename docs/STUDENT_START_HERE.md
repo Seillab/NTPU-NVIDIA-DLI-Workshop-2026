@@ -14,6 +14,9 @@ The two live sessions are for the same group. Bring a laptop, charger, and acces
 | 12:30–13:00 | Save evidence, download notebook, stop instance | Save submissions, reflect; course evaluation once after final class |
 
 The timing is a suggested classroom plan; follow instructor/TA announcements.
+## Workshop presentation
+[Download the 48-slide NVIDIA-themed student PowerPoint](../materials/NTPU_NVIDIA_DLI_2026_Student_Workshop.pptx). Review the GPU setup screenshots and core training workflow before class; the remaining computer-vision and edge AI labs are extension activities.
+
 ## Required core work (not every advanced notebook)
 1. Open [Brev](https://brev.nvidia.com/), sign in with official student email, redeem your coupon under Billing → Redeem Code. Check remaining credit before deployment.
 2. Open the [main repository](https://github.com/Seillab/NTPU-NVIDIA-DLI-Workshop-2026). Download the training manual and [core notebook](../notebooks/NTPU_NVIDIA_DLI_Complete_Workshop.ipynb). Use GitHub's Raw/Download control, not Save Page As.
