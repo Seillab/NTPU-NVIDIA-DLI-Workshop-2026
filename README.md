@@ -1,0 +1,71 @@
+# NTPU × NVIDIA DLI — Fundamentals of Deep Learning
+
+**National Taipei University · Department of Electrical Engineering**  
+Instructor: Dr. Haobijam Basanta  
+Live, in-person workshop · 51 students
+
+| Session | Date | Taiwan time (UTC+8) |
+|---|---|---|
+| Day 1 | Wednesday, December 9, 2026 | 09:00–13:00 |
+| Day 2 | Wednesday, December 16, 2026 | 09:00–13:00 |
+
+## Student materials
+
+| Resource | Download |
+|---|---|
+| Detailed student training manual | [Word document](materials/NTPU_NVIDIA_DLI_Student_Training_Manual.docx) |
+| Complete practical training notebook | [View notebook](notebooks/NTPU_NVIDIA_DLI_Complete_Workshop.ipynb) · [Download raw notebook](https://raw.githubusercontent.com/Seillab/NTPU-NVIDIA-DLI-Workshop-2026/main/notebooks/NTPU_NVIDIA_DLI_Complete_Workshop.ipynb) |
+| Blank attendance register (both sessions) | [Printable PDF](attendance/NTPU_NVIDIA_DLI_Student_Attendance_Register.pdf) |
+
+> **Required:** Use your official NTPU student email address and correct student ID. Provide identifying details only to the instructor through the designated attendance process; do not post them on GitHub. Bring your laptop and charger. Each student receives one private, single-use Brev coupon in class on December 9. The coupons expire March 31, 2027. Do not share your coupon, passwords or verification codes.
+
+## Step 1 — Check in and redeem your Brev credit
+
+1. Sign in to [NVIDIA Brev](https://brev.nvidia.com/) using your official NTPU student email.
+2. Verify your student ID and email with the instructor at attendance check-in.
+3. Receive your personal coupon from the instructor.
+4. In the Brev console, select **Billing → Redeem Code → Enter Code → Redeem**.
+5. Confirm your credit balance. If a pasted value fails, remove extra spaces or type it manually. Never expose the code in screenshots or submissions.
+
+## Step 2 — Launch the approved GPU environment
+
+1. Open the [official NVIDIA DLI course repository](https://github.com/NVDLI/fundamentals-of-deep-learning) and follow its Brev launch link.
+2. Select the recommended T4 or L4 GPU and check the estimated hourly cost. If compute is unavailable, use **Change** and select another T4/L4 provider.
+3. Deploy, wait for the environment to become available, and open its Jupyter notebook.
+4. Download the workshop notebook above and upload it into the DLI tutorials folder so the official ASL dataset helper is available.
+5. Select the provided Python kernel. Start with the runtime verification cells; confirm CUDA is available and the GPU is detected.
+
+```python
+import torch
+print(torch.cuda.is_available())
+if torch.cuda.is_available():
+    print(torch.cuda.get_device_name(0))
+```
+
+## Step 3 — Conduct the training experiments
+
+Run notebook cells in order. Inspect image samples, class distributions and tensors; preprocess the data; train and validate models; save the outputs.
+
+- Lab 1: MNIST digit recognition (ANN)
+- Lab 2: American Sign Language (ASL) classification (ANN)
+- Lab 3: ASL classification (CNN)
+- Compare accuracy, macro precision, recall, F1, losses, confusion matrices and misclassified images. Compare ASL ANN vs CNN using the same split.
+- Save and reload model checkpoints; perform inference.
+- Record actual results, not assumed or copied figures. MNIST downloads through torchvision; ASL uses the official course data helper or instructor-provided CSVs.
+
+## Step 4 — Save and submit
+
+- Save the completed notebook with executed outputs, exported results ZIP, model comparison table, training and validation curves, confusion matrices, prediction examples, and written findings.
+- Follow the instructor's private submission channel and naming instructions. Do not upload completed submissions or attendance records to this public repository.
+- Download and verify your files before stopping the GPU instance. Follow the instructor's instructions about storage and compute charges.
+
+## Additional learning and support
+
+- [NVIDIA DLI open-source Fundamentals of Deep Learning](https://github.com/NVDLI/fundamentals-of-deep-learning)
+- [NVIDIA Brev Getting Started](https://docs.nvidia.com/brev/latest/getting-started/overview)
+- [PyTorch Learn the Basics](https://docs.pytorch.org/tutorials/beginner/basics/intro.html)
+- Brev technical support: brev-support@nvidia.com
+
+**Certificate notice:** The open-source Fundamentals of Deep Learning course does not currently offer a certificate of completion according to the educator's approval email.
+
+These NTPU classroom materials supplement the official NVIDIA course; they are not an official NVIDIA certification program.
