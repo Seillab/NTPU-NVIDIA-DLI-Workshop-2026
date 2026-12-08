@@ -9,6 +9,33 @@ Live, in-person workshop · 51 students
 | Day 1 | Wednesday, December 9, 2026 | 09:00–13:00 |
 | Day 2 | Wednesday, December 16, 2026 | 09:00–13:00 |
 
+## Start here — student instructions and course roadmap
+
+**[Read the complete student start guide first](docs/STUDENT_START_HERE.md).** It covers Dec 9 and Dec 16, Brev check-in, notebook download, learning pathway, expected evidence, and submission. Finish the core Fundamentals notebook first. The additional extension labs are for assigned or self-paced practice; students are not expected to complete all 11 notebooks during the two workshops.
+
+| Course resource | Purpose |
+|---|---|
+| [Student Start Here](docs/STUDENT_START_HERE.md) | Session schedule, required workflow, optional labs |
+| [Environment and Validation Checklist](docs/ENVIRONMENT_AND_VALIDATION.md) | GPU, reproducibility, package compatibility, smoke test |
+| [Experiment Report Template](docs/EXPERIMENT_REPORT_TEMPLATE.md) | Standardized results and reflection |
+| [Assessment and Course Outcomes](docs/ASSESSMENT_AND_OUTCOMES.md) | Proposed rubric and competency mapping |
+| [Teaching Portfolio Guide](docs/TEACHING_PORTFOLIO_GUIDE.md) | Privacy-preserving evidence and improvement cycle |
+
+### Further interactive practical notebooks
+
+| Additional notebook | Level | Files |
+|---|---|---|
+| Image classification (CNN, ResNet, ViT) | Core extension | [View](notebooks/NTPU_Image_Classification_CNN_ResNet_ViT_Interactive_Lab.ipynb) · [Download](https://raw.githubusercontent.com/Seillab/NTPU-NVIDIA-DLI-Workshop-2026/main/notebooks/NTPU_Image_Classification_CNN_ResNet_ViT_Interactive_Lab.ipynb) |
+| Multi-object tracking (ByteTrack, BoT-SORT) | Applied | [View](notebooks/NTPU_YOLO26_Multi_Object_Tracking_Interactive_Lab.ipynb) · [Download](https://raw.githubusercontent.com/Seillab/NTPU-NVIDIA-DLI-Workshop-2026/main/notebooks/NTPU_YOLO26_Multi_Object_Tracking_Interactive_Lab.ipynb) |
+| Dataset annotation and conversion | Core extension | [View](notebooks/NTPU_Dataset_Annotation_Conversion_Interactive_Lab.ipynb) · [Download](https://raw.githubusercontent.com/Seillab/NTPU-NVIDIA-DLI-Workshop-2026/main/notebooks/NTPU_Dataset_Annotation_Conversion_Interactive_Lab.ipynb) |
+| Explainability (Grad-CAM) | Applied | [View](notebooks/NTPU_GradCAM_Model_Explainability_Interactive_Lab.ipynb) · [Download](https://raw.githubusercontent.com/Seillab/NTPU-NVIDIA-DLI-Workshop-2026/main/notebooks/NTPU_GradCAM_Model_Explainability_Interactive_Lab.ipynb) |
+| Model optimization (FP32/FP16/INT8) | Advanced | [View](notebooks/NTPU_YOLO26_Model_Optimization_Interactive_Lab.ipynb) · [Download](https://raw.githubusercontent.com/Seillab/NTPU-NVIDIA-DLI-Workshop-2026/main/notebooks/NTPU_YOLO26_Model_Optimization_Interactive_Lab.ipynb) |
+| Industrial anomaly detection | Advanced | [View](notebooks/NTPU_Industrial_Anomaly_Detection_Interactive_Lab.ipynb) · [Download](https://raw.githubusercontent.com/Seillab/NTPU-NVIDIA-DLI-Workshop-2026/main/notebooks/NTPU_Industrial_Anomaly_Detection_Interactive_Lab.ipynb) |
+| Vision Transformer transfer learning | Advanced | [View](notebooks/NTPU_ViT_Transfer_Learning_Interactive_Lab.ipynb) · [Download](https://raw.githubusercontent.com/Seillab/NTPU-NVIDIA-DLI-Workshop-2026/main/notebooks/NTPU_ViT_Transfer_Learning_Interactive_Lab.ipynb) |
+
+
+**Quality status:** All notebook Python cells compile. Synthetic annotation conversion checks passed; the three YOLO core extensions also passed synthetic annotation, geometry, preprocessing and leakage tests. Actual GPU training, downloads, and physical-device execution remain to be confirmed by the instructor/TA on the intended runtime. Report measured outcomes only.
+
 ## Student materials
 
 | Resource | Download |
